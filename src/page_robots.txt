@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://quizminto.online/sitemap.xml
